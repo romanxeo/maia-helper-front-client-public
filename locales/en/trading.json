@@ -2,5 +2,9 @@
   "DISABLE_CREATE_TRADE": "Cannot open the trade. Enter the PIN code on the preferences page",
   "CREATE_TRADE_PROCESSING": "Opening the Trade. Please wait",
   "CREATE_TRADE_BUY": "Open Buy Trade",
-  "CREATE_TRADE_SELL": "Open Sell Trade"
+  "CREATE_TRADE_SELL": "Open Sell Trade",
+  "cap_total": "Position limit reached: {{current}}/{{limit}} open",
+  "cap_buy": "Long limit reached: {{current}}/{{limit}} open longs",
+  "cap_sell": "Short limit reached: {{current}}/{{limit}} open shorts",
+  "cap_skew": "Skew limit reached: {{current}}/{{limit}}"
 }
